@@ -1,0 +1,27 @@
+{
+  "name": "ip-project",
+  "version": "1.0.0",
+  "description": "This is a website that can use to track all the details of employee and department",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RASLM10/Company-Pro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RASLM10/Company-Pro/issues"
+  },
+  "homepage": "https://github.com/RASLM10/Company-Pro#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
